@@ -216,4 +216,4 @@ a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-ra
   .toc-list a[aria-current] { border-bottom-color: var(--bright); }
 }
 /* Make everything smaller */
-html { font-size: 80%; }
+html { font-size: 87.5%; }
