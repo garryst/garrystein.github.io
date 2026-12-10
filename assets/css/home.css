@@ -183,3 +183,15 @@ a.resume-button:hover { background:var(--forest); border-color:var(--forest); co
     padding: 1.75rem;
   }
 }
+/* Grainger logo in the At a glance box */
+.aside-top {
+  align-items: center;
+  gap: 1rem;
+}
+
+.grainger-logo {
+  width: 7rem;
+  max-width: 45%;
+  height: auto;
+  object-fit: contain;
+}
