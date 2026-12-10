@@ -1,6 +1,6 @@
 ---
 title: Helping customers navigate a new cybersecurity service request experience
-summary: Research with two Hexeon users revealed uncertainty about requesting cybersecurity services, informing recommendations for clearer steps, terminology, and support.
+summary: Research with five Hexeon users revealed uncertainty about requesting cybersecurity services, informing recommendations for clearer steps, terminology, and support.
 year: 2024
 role: UX research intern
 methods: Moderated usability testing, User interviews, Qualitative analysis
@@ -37,7 +37,7 @@ As a UX research intern, I worked with a senior designer and collaborated with p
 
 ### The study
 
-Over two weeks in July 2024, I evaluated the prototype with two customers who had prior experience using Hexeon. Both came from the same organization, bringing product and security perspectives to the discussion. The study used a Figma prototype, Microsoft Teams for the conversation, and Dovetail to organize and analyze feedback.
+Over two weeks in July 2024, I evaluated the prototype with five customers who had prior experience using Hexeon. Both came from the same organization, bringing product and security perspectives to the discussion. The study used a Figma prototype, Microsoft Teams for the conversation, and Dovetail to organize and analyze feedback.
 
 - **5 customers** with previous Hexeon experience
 - **2 weeks** of research, from July 15 to July 26
