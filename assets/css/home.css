@@ -165,3 +165,21 @@ a.resume-button:hover { background:var(--forest); border-color:var(--forest); co
   mix-blend-mode: normal;
   opacity: 1;
 }
+
+/* Give the At a glance box more space */
+.hero-aside {
+  padding: 2.25rem;
+  min-height: 22rem;
+}
+
+.intro-facts {
+  margin-top: 3rem;
+  gap: 2rem 1.75rem;
+}
+
+@media (max-width: 42rem) {
+  .hero-aside {
+    min-height: 0;
+    padding: 1.75rem;
+  }
+}
