@@ -19,18 +19,36 @@ layout: default
 
     <div class="hero-aside">
       <div class="aside-top">
-      <span>AT A GLANCE</span>
-    <img
-    class="grainger-logo"
-    src="{{ '/images/Grainger-Logo.jpg' | https://www.grainger.com/ }}"
-    alt="Grainger"
-  >
-</div>
+        <span>AT A GLANCE</span>
+        <span aria-hidden="true">✳</span>
+      </div>
+
       <dl class="intro-facts">
-        {% if page.now %}<div><dt>Currently</dt><dd>{{ page.now }}</dd></div>{% endif %}
-        {% if page.focus %}<div><dt>Focus</dt><dd>{{ page.focus }}</dd></div>{% endif %}
-        {% if page.based %}<div><dt>Based in</dt><dd>{{ page.based }}</dd></div>{% endif %}
-        {% if page.open_to %}<div><dt>Open to</dt><dd>{{ page.open_to }}</dd></div>{% endif %}
+        {% if page.now %}
+          <div>
+            <dt>Currently</dt>
+            <dd>
+              {{ page.now }}
+              <img
+                src="{{ '/images/Grainger-Logo.jpg' | relative_url }}"
+                alt=""
+                style="display: block; width: 7rem; max-width: 100%; height: auto; margin-top: 0.5rem;"
+              >
+            </dd>
+          </div>
+        {% endif %}
+
+        {% if page.focus %}
+          <div><dt>Focus</dt><dd>{{ page.focus }}</dd></div>
+        {% endif %}
+
+        {% if page.based %}
+          <div><dt>Based in</dt><dd>{{ page.based }}</dd></div>
+        {% endif %}
+
+        {% if page.open_to %}
+          <div><dt>Open to</dt><dd>{{ page.open_to }}</dd></div>
+        {% endif %}
       </dl>
     </div>
   </div>
@@ -88,7 +106,10 @@ layout: default
       <aside class="about-sidebar">
         {% if page.about_image %}
           <figure class="home-portrait">
-            <img src="{{ page.about_image | relative_url }}" alt="{{ page.about_image_alt | default: 'Illustration of Garry Stein' }}">
+            <img
+              src="{{ page.about_image | relative_url }}"
+              alt="{{ page.about_image_alt | default: 'Illustration of Garry Stein' }}"
+            >
           </figure>
         {% endif %}
       </aside>
@@ -123,10 +144,16 @@ layout: default
       <h2>Get in touch<span class="accent">.</span></h2>
       <p>{{ page.contact_text }}</p>
       <div class="contact-actions">
-        <a href="mailto:{{ site.email }}">Send an email <span aria-hidden="true">↗</span></a>
-        <a href="{{ site.linkedin }}">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="mailto:{{ site.email }}">
+          Send an email <span aria-hidden="true">↗</span>
+        </a>
+        <a href="{{ site.linkedin }}">
+          Connect on LinkedIn <span aria-hidden="true">↗</span>
+        </a>
         {% if site.resume %}
-          <a href="{% if site.resume contains 'http' %}{{ site.resume }}{% else %}{{ site.resume | relative_url }}{% endif %}">View resume <span aria-hidden="true">↗</span></a>
+          <a href="{% if site.resume contains 'http' %}{{ site.resume }}{% else %}{{ site.resume | relative_url }}{% endif %}">
+            View resume <span aria-hidden="true">↗</span>
+          </a>
         {% endif %}
       </div>
     </div>
