@@ -1,4 +1,5 @@
 ---
+featured: false
 title: BobaTalks Major Guide
 summary: Helping students explore college majors and careers based on their interests, skills, and passions.
 role: UX Researcher
