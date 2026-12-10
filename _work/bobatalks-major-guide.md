@@ -8,7 +8,7 @@ team: Researchers, designers, product managers and developers
 order: 1
 company: BobaTalks
 # To show the BobaTalks logo on the home page tile, upload it to the images folder, then remove the # on the next line and match the file name
-logo: /images/bobatalks.png
+logo: /images/Boba.jpg
 ---
 
 ## The problem
