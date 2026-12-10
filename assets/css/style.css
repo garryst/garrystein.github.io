@@ -265,3 +265,12 @@ html { font-size: 87.5%; }
 .case-body .prose blockquote {
   max-width: none;
 }
+
+/* Grainger logo beneath the current workplace */
+.intro-facts .grainger-logo {
+  display: block;
+  width: 7rem;
+  max-width: 100%;
+  height: auto;
+  margin-top: 0.5rem;
+}
