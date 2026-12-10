@@ -19,9 +19,13 @@ layout: default
 
     <div class="hero-aside">
       <div class="aside-top">
-        <span>AT A GLANCE</span>
-        <span aria-hidden="true">✳</span>
-      </div>
+      <span>AT A GLANCE</span>
+    <img
+    class="grainger-logo"
+    src="{{ '/images/Grainger-Logo.jpg' | https://www.grainger.com/ }}"
+    alt="Grainger"
+  >
+</div>
       <dl class="intro-facts">
         {% if page.now %}<div><dt>Currently</dt><dd>{{ page.now }}</dd></div>{% endif %}
         {% if page.focus %}<div><dt>Focus</dt><dd>{{ page.focus }}</dd></div>{% endif %}
