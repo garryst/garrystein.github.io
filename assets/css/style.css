@@ -249,3 +249,7 @@ html { font-size: 87.5%; }
 .hero-card { background: rgba(255, 255, 255, 0.14); border-color: rgba(255, 255, 255, 0.35); }
 .hero-card dt { color: #eaf8f8; }
 .btn-light { color: #0e7c83; }
+
+/* Logo or picture on tiles: no white box, larger */
+.tile-logo { background: none; padding: 0; border-radius: 0; height: 7rem; justify-content: flex-start; }
+.tile-logo img { height: 100%; width: auto; max-width: 100%; object-fit: contain; object-position: left center; }
