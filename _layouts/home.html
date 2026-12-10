@@ -1,66 +1,50 @@
 ---
 layout: default
 ---
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <h1>{{ page.headline }}</h1>
-      <p class="hero-sub">{{ page.subhead }}</p>
-      <div class="actions">
-        <a class="btn btn-light" href="#work">See my work</a>
-        {% if site.resume %}<a class="btn btn-line" href="{% if site.resume contains 'http' %}{{ site.resume }}{% else %}{{ site.resume | relative_url }}{% endif %}">View resume</a>{% endif %}
-      </div>
+<section class="home-hero" aria-labelledby="intro-title">
+  <div class="wrap hero-layout">
+    <div class="hero-intro">
+      <p class="eyebrow"><span class="status-dot"></span> UX RESEARCHER <span class="eyebrow-divider">/</span> {{ page.based | upcase }}</p>
+      <h1 id="intro-title">{{ page.headline }}</h1>
+      <p class="intro-text">{{ page.subhead }}</p>
+      <a class="home-link" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
     </div>
-    <dl class="hero-card">
-      {% if page.now %}<div><dt>Now</dt><dd>{{ page.now }}</dd></div>{% endif %}
-      {% if page.focus %}<div><dt>Focus</dt><dd>{{ page.focus }}</dd></div>{% endif %}
-      {% if page.based %}<div><dt>Based in</dt><dd>{{ page.based }}</dd></div>{% endif %}
-      {% if page.open_to %}<div><dt>Open to</dt><dd>{{ page.open_to }}</dd></div>{% endif %}
-    </dl>
+    <div class="hero-aside">
+      <div class="aside-top"><span>AT A GLANCE</span><span aria-hidden="true">✳</span></div>
+      <dl class="intro-facts">
+        {% if page.now %}<div><dt>Currently</dt><dd>{{ page.now }}</dd></div>{% endif %}
+        {% if page.focus %}<div><dt>Focus</dt><dd>{{ page.focus }}</dd></div>{% endif %}
+        {% if page.based %}<div><dt>Based in</dt><dd>{{ page.based }}</dd></div>{% endif %}
+        {% if page.open_to %}<div><dt>Open to</dt><dd>{{ page.open_to }}</dd></div>{% endif %}
+      </dl>
+    </div>
   </div>
 </section>
 
-<section id="work" class="section">
+<section id="work" class="home-section work-section">
   <div class="wrap">
-    <h2 class="section-title">Selected work</h2>
-    <div class="tiles">
+    <div class="section-heading"><h2>Selected work<span class="accent">.</span></h2></div>
+    <div class="work-list">
       {% assign studies = site.work | sort: "order" %}
-      {% for s in studies %}
-      <a class="tile" href="{{ s.url | relative_url }}">
-        <div class="tile-top"><span class="tile-year">{{ s.year }}</span><span class="tile-role">{{ s.role }}</span></div>
-        {% if s.logo %}<div class="tile-logo"><img src="{{ s.logo | relative_url }}" alt="{% if s.company %}{{ s.company }} logo{% endif %}"></div>{% endif %}
-        <h3>{{ s.title }}</h3>
-        <p>{{ s.summary }}</p>
-        <ul class="tags">{% assign tags = s.methods | split: ", " %}{% for t in tags %}<li>{{ t }}</li>{% endfor %}</ul>
+      {% for s in studies %}{% unless s.featured == false %}
+      <a class="project-card" href="{{ s.url | relative_url }}">
+        <div class="project-visual">{% if s.logo %}<img src="{{ s.logo | relative_url }}" alt="">{% else %}<span class="project-placeholder" aria-hidden="true">✳</span>{% endif %}<span class="visual-index" aria-hidden="true">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span></div>
+        <div class="project-info"><div class="project-meta"><span>{{ s.company | default: 'CASE STUDY' }}</span>{% if s.year %}<span>{{ s.year }}</span>{% endif %}</div><h3>{{ s.title }}</h3><div class="project-footer"><span>{{ s.role }}</span><span class="project-arrow" aria-label="Read case study">↗</span></div></div>
       </a>
-      {% endfor %}
+      {% endunless %}{% endfor %}
     </div>
   </div>
 </section>
 
-<section id="about" class="section section-mist">
-  <div class="wrap about-grid">
-    <div class="prose about-text">
-      <h2 class="section-title">About me</h2>
-      {{ content }}
-    </div>
-    <aside class="about-side">
-      {% if page.about_image %}<figure class="about-art"><img src="{{ page.about_image | relative_url }}" alt="{{ page.about_image_alt }}"></figure>{% endif %}
-      <h3>Methods and tools</h3>
-      <ul class="tags tags-solid">
-        {% for skill in page.skills %}<li>{{ skill }}</li>{% endfor %}
-      </ul>
-    </aside>
+<section id="about" class="home-section about-section">
+  <div class="wrap"><div class="section-heading"><h2>About me<span class="accent">.</span></h2></div>
+    <div class="about-layout"><aside class="about-sidebar">
+      {% if page.about_image %}<figure class="home-portrait"><img src="{{ page.about_image | relative_url }}" alt="{{ page.about_image_alt | default: 'Illustration of Garry Stein' }}"></figure>{% endif %}
+    </aside><div class="about-copy">{{ content }}</div>
+      <div class="methods"><h3>Methods and tools</h3><ul>{% for skill in page.skills %}<li>{{ skill }}</li>{% endfor %}</ul>
+        {% if site.resume %}<a class="resume-button" href="{% if site.resume contains 'http' %}{{ site.resume }}{% else %}{{ site.resume | relative_url }}{% endif %}">{% else %}<span class="resume-button resume-unavailable" aria-disabled="true" title="Resume link not added yet">{% endif %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 2.75h8l4 4V21H6z"/><path d="M14 2.75V7h4M9 11h6M9 15h6"/></svg>View Full Resume <span aria-hidden="true">→</span>{% if site.resume %}</a>{% else %}</span>{% endif %}
+      </div></div>
   </div>
 </section>
 
-<section id="contact" class="section">
-  <div class="wrap">
-    <h2 class="section-title">{{ page.contact_heading | default: "Get in touch" }}</h2>
-    <p class="contact-text">{{ page.contact_text }}</p>
-    <div class="actions">
-      <a class="btn btn-dark" href="mailto:{{ site.email }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Send an email</a>
-      <a class="btn btn-outline" href="{{ site.linkedin }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>Connect on LinkedIn</a>
-    </div>
-  </div>
-</section>
+<section id="contact" class="home-section contact-section"><div class="wrap"><div class="contact-panel"><h2>Get in touch<span class="accent">.</span></h2><p>{{ page.contact_text }}</p><div class="contact-actions"><a href="mailto:{{ site.email }}">Send an email <span aria-hidden="true">↗</span></a><a href="{{ site.linkedin }}">Connect on LinkedIn <span aria-hidden="true">↗</span></a>{% if site.resume %}<a href="{% if site.resume contains 'http' %}{{ site.resume }}{% else %}{{ site.resume | relative_url }}{% endif %}">View resume <span aria-hidden="true">↗</span></a>{% endif %}</div></div></div></section>
