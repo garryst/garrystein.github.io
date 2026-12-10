@@ -203,3 +203,9 @@ a.resume-button:hover { background:var(--forest); border-color:var(--forest); co
   height: auto;
   margin-top: 0.5rem;
 }
+
+/* Make the QED Lab image visible on its light card */
+.project-visual img[src$="/QEDlab.png"] {
+  mix-blend-mode: normal;
+  filter: brightness(0);
+}
