@@ -195,3 +195,11 @@ a.resume-button:hover { background:var(--forest); border-color:var(--forest); co
   height: auto;
   object-fit: contain;
 }
+/* Grainger logo beneath the current workplace */
+.intro-facts .grainger-logo {
+  display: block;
+  width: 7rem;
+  max-width: 100%;
+  height: auto;
+  margin-top: 0.5rem;
+}
