@@ -1,15 +1,17 @@
 ---
 layout: default
 ---
-<section class="hero">
-  <div class="wrap">
-    <h1>{{ page.headline }}</h1>
-    <p class="hero-sub">{{ page.subhead }}</p>
-    <div class="actions">
-      <a class="btn btn-light" href="#work">See my work</a>
-      {% if site.resume %}<a class="btn btn-line" href="{% if site.resume contains 'http' %}{{ site.resume }}{% else %}{{ site.resume | relative_url }}{% endif %}">View resume</a>{% endif %}
+section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>{{ page.headline }}</h1>
+      <p class="hero-sub">{{ page.subhead }}</p>
+      <div class="actions">
+        <a class="btn btn-light" href="#work">See my work</a>
+        {% if site.resume %}<a class="btn btn-line" href="{% if site.resume contains 'http' %}{{ site.resume }}{% else %}{{ site.resume | relative_url }}{% endif %}">View resume</a>{% endif %}
+      </div>
     </div>
-    <dl class="facts-row">
+    <dl class="hero-card">
       {% if page.now %}<div><dt>Now</dt><dd>{{ page.now }}</dd></div>{% endif %}
       {% if page.focus %}<div><dt>Focus</dt><dd>{{ page.focus }}</dd></div>{% endif %}
       {% if page.based %}<div><dt>Based in</dt><dd>{{ page.based }}</dd></div>{% endif %}
