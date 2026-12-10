@@ -1,4 +1,4 @@
-# UXR portfolio (full-width design)
+# UXR portfolio
 
 Edit Markdown files on github.com. GitHub rebuilds the site when you commit.
 
