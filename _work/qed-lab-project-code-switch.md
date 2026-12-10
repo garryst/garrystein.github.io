@@ -8,7 +8,7 @@ timeline: January 2022 – May 2023
 team: Two professors and lab coordinators, and one research assistant
 order: 2
 company: QED Lab
-logo: /images/QEDlab.jpg
+logo: /images/QEDlab.png
 ---
 
 ## The problem
