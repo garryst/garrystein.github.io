@@ -167,4 +167,4 @@ Looking back, I would have spent more time identifying our biggest research ques
 
 This project also reminded me why it's important to challenge our assumptions. What we initially thought students needed wasn't necessarily the full picture, and talking directly with them helped us better understand the different ways they approached choosing a major or career.
 
-[Visit the BobaTalks website]((https://www.bobatalks.com/))
+[Visit the BobaTalks website](https://www.bobatalks.com/)
