@@ -158,4 +158,10 @@ a.resume-button:hover { background:var(--forest); border-color:var(--forest); co
     height: 13rem;
     max-height: 13rem;
   }
+  
+}
+/* Show the BobaTalks image without blending */
+.project-visual img[src$="/Boba.jpg"] {
+  mix-blend-mode: normal;
+  opacity: 1;
 }
