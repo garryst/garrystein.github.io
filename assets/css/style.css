@@ -215,8 +215,10 @@ a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-ra
 @media (max-width: 62rem) {
   .toc-list a[aria-current] { border-bottom-color: var(--bright); }
 }
+
 /* Make everything smaller */
 html { font-size: 87.5%; }
+
 /* Two-column hero */
 .hero { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
@@ -231,3 +233,12 @@ html { font-size: 87.5%; }
 @media (max-width: 62rem) {
   .hero-grid { grid-template-columns: 1fr; }
 }
+
+/* Smaller headings */
+.hero h1 { font-size: clamp(1.6rem, 2.6vw, 2.25rem); line-height: 1.2; }
+.section-title { font-size: clamp(1.5rem, 2.4vw, 2rem); margin-bottom: 1.5rem; }
+.tile h3 { font-size: clamp(1.3rem, 2vw, 1.6rem); }
+.case-hero h1 { font-size: clamp(1.75rem, 3.2vw, 2.6rem); }
+.prose h2 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); margin-top: 3rem; }
+.prose h3 { font-size: 1.25rem; }
+.hero-sub, .lede { font-size: clamp(1.1rem, 1.6vw, 1.25rem); }
