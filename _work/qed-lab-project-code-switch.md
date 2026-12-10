@@ -132,4 +132,4 @@ The game was not launched during my time with the lab, and the team chose to ove
 
 Project Code Switch was a collaboration with the Quantitative Experience Design Lab at the University of Utah.
 
-[Visit the QED Lab website](http://qed.cs.utah.edu/)
+[Visit the QED Lab website]((https://qed.games.utah.edu/))
