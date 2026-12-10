@@ -253,3 +253,15 @@ html { font-size: 87.5%; }
 /* Logo or picture on tiles: no white box, larger */
 .tile-logo { background: none; padding: 0; border-radius: 0; height: 7rem; justify-content: flex-start; }
 .tile-logo img { height: 100%; width: auto; max-width: 100%; object-fit: contain; object-position: left center; }
+
+/* Use more of the available width on case-study pages */
+.case-body .prose {
+  max-width: none;
+}
+
+.case-body .prose p,
+.case-body .prose > ul,
+.case-body .prose > ol,
+.case-body .prose blockquote {
+  max-width: none;
+}
