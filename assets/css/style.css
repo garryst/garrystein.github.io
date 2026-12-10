@@ -242,3 +242,10 @@ html { font-size: 87.5%; }
 .prose h2 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); margin-top: 3rem; }
 .prose h3 { font-size: 1.25rem; }
 .hero-sub, .lede { font-size: clamp(1.1rem, 1.6vw, 1.25rem); }
+
+/* Teal hero */
+.hero { background: #0e7c83; }
+.hero-sub { color: #fff; }
+.hero-card { background: rgba(255, 255, 255, 0.14); border-color: rgba(255, 255, 255, 0.35); }
+.hero-card dt { color: #eaf8f8; }
+.btn-light { color: #0e7c83; }
