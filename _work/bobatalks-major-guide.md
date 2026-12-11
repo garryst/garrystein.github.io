@@ -2,9 +2,9 @@
 title: Helping students explore majors and careers with the BobaTalks Major Guide
 summary: Research with students helped reframe a major-selection quiz as a tool for exploring interests, while usability testing informed changes to the experience.
 year: 2022
-role: UX researcher
+role: Sole UX researcher
 methods: Screener survey, User interviews, Competitive analysis, Usability testing, Affinity mapping
-team: Researchers, designers, product managers and developers
+team: Product managers, designers and developers
 order: 1
 company: BobaTalks
 logo: /images/Boba.jpg
@@ -24,17 +24,17 @@ Before getting too far into the design, we needed to understand the problem from
 
 ## My role
 
-As a UX researcher, I worked with researchers, designers, product managers, and developers throughout the project. My contributions included creating a screener survey, recruiting students for interviews, and working with the design team to connect research findings to product decisions.
+As the sole UX researcher, I worked with designers, product managers, and developers throughout the project. I created the screener survey, recruited students for interviews, and worked with the design team to connect research findings to product decisions.
 
 - **Screener and recruitment** Created a survey and recruited students for interviews
-- **Understanding the landscape** Worked with the team to examine existing major and career exploration tools
+- **Understanding the landscape** Examined existing major and career exploration tools with the design team
 - **Evaluating the design** Supported moderated and unmoderated usability testing and reviewed feedback
 - **Design partnership** Worked with the team to connect findings to changes in the experience
 {: .cards}
 
 ## The research journey
 
-We used discovery research to understand students' experiences, examined existing tools, and then evaluated the emerging design through usability testing. Findings were shared with the design team as the experience developed.
+We used discovery research to understand students' experiences, examined existing tools, and then evaluated the emerging design through usability testing. Findings were shared with the design team as the experience developed. The project presentation places the initial research and design activities between November 2022 and February 2023.
 
 ![Research journey: discover through a screener and interviews; explore through affinity mapping and competitive analysis; evaluate through moderated and unmoderated testing; refine by sharing findings and informing design decisions.]({{ '/images/bobatalks-research-journey.png' | relative_url }})
 
@@ -46,7 +46,7 @@ We used discovery research to understand students' experiences, examined existin
 
 The project focused on late high school and early college students in the United States who were interested in exploring a major or career. The screener was used to identify potential participants and learn about students' experiences and the resources they used.
 
-The project presentation reports 36 total for the screener and seven remote interviews. The usability-testing phase included five moderated participants and 23 unmoderated participants.
+The project presentation reports 36 total for the screener and seven remote interviews. The screener also found that 47% of respondents used third-party websites to explore majors and careers. The usability-testing phase included five moderated participants and 23 unmoderated participants.
 
 - **36** reported in the screener
 - **7** remote student interviews
@@ -60,7 +60,7 @@ These numbers describe different research activities; they should not be read as
 
 Many screener respondents reported already knowing what major they wanted to pursue. That raised a question: how useful would a Major Guide be for someone who already had a path in mind?
 
-The interviews gave us a more nuanced view. Among the seven students interviewed, all seven described wishing they had a tool to help them identify their interests before switching or deciding on a major. All seven also described taking a course to explore an interest and discovering whether they liked the subject.
+The interviews gave us a more nuanced view. We asked students how they arrived at their current major, how they searched for information about majors, and whether they used existing major or career websites. Among the seven students interviewed, all seven described wishing they had a tool to help them identify their interests before switching or deciding on a major. All seven also described taking a course to explore an interest and discovering whether they liked the subject.
 
 > Even when students had a major in mind, their path wasn't always straightforward. We saw an opportunity to support exploration before a student committed to a direction.
 {: .finding}
@@ -73,11 +73,30 @@ The discovery research prompted the team to revisit what the Major Guide was mea
 
 *The research helped shift the focus toward learning about possibilities, rather than telling students what they should major in.*
 
+### Connecting student and organizational goals
+
+The team also considered how a useful student experience could support BobaTalks' goals. The organization wanted to give students valuable career guidance while encouraging engagement with its resources and completion of the quiz. Students needed a way to explore majors and careers that reflected their interests and skills and to feel more confident about their options.
+
+- **Student goals** Explore relevant options, receive guidance, and build confidence in their next steps
+- **BobaTalks goals** Provide valuable guidance and encourage engagement with the platform and quiz
+- **Shared opportunity** Help students understand their interests and skills and consider paths they might not have explored otherwise
+{: .cards}
+
+These were goals for the experience, not measured outcomes of the project.
+
 ### Learning from existing tools
 
 The research and design team also reviewed existing major and career exploration tools. We looked at how they helped students discover their interests, what information they provided, and how their experiences were structured.
 
-Many of the quizzes we reviewed were lengthy and required students to answer numerous questions before receiving results. This gave the team a direction to explore: could a shorter experience help students find relevant information while encouraging exploration?
+The presentation documented a comparison of three resources. These observations reflect the versions the team reviewed during the project:
+
+| Resource | What we found useful | Opportunity we noticed |
+| --- | --- | --- |
+| What Can I Do With This Major? | Extensive information about majors and potential careers across different settings | Information was lengthy, and the team did not find a quiz or planning feature |
+| BigFuture on College Board | A quiz with a scale for expressing interest in work activities | The reviewed experience asked many questions before showing results |
+| California College Guidance Initiative | Major search, filters, and information about salaries and education levels | Some career-planning features required an account and personal information |
+
+The comparison helped us consider tradeoffs between depth, accessibility, and the effort required before students could explore options. Many of the quizzes we reviewed were lengthy and required students to answer numerous questions before receiving results. This gave the team a direction to explore: could a shorter experience help students find relevant information while encouraging exploration?
 
 ## Evaluating the experience
 
